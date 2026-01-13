@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamu Dishes Restaurant</title>
+    
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Tamu Dishes</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section class="hero">
+    <div class="hero-content text-center">
+        <h1>Welcome to Tamu Dishes</h1>
+        <a href="#menu" class="btn btn-primary btn-lg mt-3">Explore Our Menu</a>
+    </div>
+</section>
+
+<section id="menu" class="menu-section text-center">
+    <div class="menu-overlay">
+        <h2 class="mb-4">Our Menu</h2>
+        <div class="container">
+            <div class="row g-4">
+                <!-- Burger -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/burger.jpg" class="card-img-top menu-img" alt="Burger">
+                        <div class="card-body">
+                            <h5 class="card-title">Juicy Burger</h5>
+                            <p class="card-text">A delicious beef burger with fresh lettuce and cheese.</p>
+                            <p class="fw-bold">Ksh. 1200</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pasta -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/pasta.jpg" class="card-img-top menu-img" alt="Pasta">
+                        <div class="card-body">
+                            <h5 class="card-title">Creamy Pasta</h5>
+                            <p class="card-text">Pasta tossed in a rich and creamy sauce with herbs.</p>
+                            <p class="fw-bold">Ksh. 1100</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dessert -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="images/cake.jpg" class="card-img-top menu-img" alt="Dessert">
+                        <div class="card-body">
+                            <h5 class="card-title">Chocolate Dessert</h5>
+                            <p class="card-text">Decadent chocolate cake topped with fresh berries.</p>
+                            <p class="fw-bold">Ksh. 600</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Us -->
+<section id="about" class="py-5 bg-light">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-md-6">
+                <img src="images/about.jpg" class="about-img" alt="About Us">
+            </div>
+            <div class="col-md-6">
+                <h2>About Us</h2>
+                <p>Tamu Dishes has been serving mouth-watering dishes since 2005. Our chefs use the finest ingredients to bring you a delightful dining experience every time. Whether you're here for a quick bite or a family dinner, we've got something special for everyone.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Contact Us</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Your Name">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="Your Email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="4" placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    <p>&copy; 2026 Tamu Dishes Restaurant. All rights reserved.</p>
+    <div>
+        <a href="#"><i class="bi bi-facebook"></i> Facebook</a>
+        <a href="#"><i class="bi bi-twitter"></i> Twitter</a>
+        <a href="#"><i class="bi bi-instagram"></i> Instagram</a>
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
